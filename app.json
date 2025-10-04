@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "attendanceappv1",
+    "slug": "attendanceappv1",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.attendanceappv1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.attendanceappv1"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Attendance App",
+      "shortName": "Attendance",
+      "description": "Manage attendance, marks, events, and communication between students and teachers",
+      "themeColor": "#1976d2",
+      "backgroundColor": "#ffffff",
+      "display": "standalone",
+      "orientation": "portrait",
+      "scope": "/",
+      "startUrl": "/",
+      "bundler": "metro",
+      "output": "static",
+      "build": {
+        "babel": {
+          "include": ["@react-navigation"]
+        }
+      }
+    }
+  }
+}
+
